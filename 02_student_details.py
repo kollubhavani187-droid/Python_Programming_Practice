@@ -1,0 +1,18 @@
+name=input("Enter the name:")
+age=int(input("Enter the age:"))
+college=input("Enter the college:")
+course=input("Enter the course:")
+subject1=int(input("Enter first subject:"))
+subject2=int(input("Enter second subject:"))
+subject3=int(input("Enter third subject:"))
+total=subject1+subject2+subject3
+average=(subject1+subject2+subject3)/3
+print("Student Name:",name)
+print("Age:",age)
+print("College:",college)
+print("Course:",course)
+print("Subject1:",subject1)
+print("Subject2:",subject2)
+print("Subject3:",subject3)
+print("Total Marks:",total)
+print("Average Marks:",average)
